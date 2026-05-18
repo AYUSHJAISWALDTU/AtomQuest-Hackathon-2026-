@@ -1,0 +1,25 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=DM+Sans:wght@400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: "DM Sans", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  body { @apply bg-stone-50 text-stone-900; }
+  h1, h2, h3 { font-family: "Fraunces", Georgia, serif; letter-spacing: -0.02em; }
+}
+
+@layer components {
+  .btn-primary { @apply px-3 py-2 bg-emerald-700 text-white rounded-lg text-sm hover:bg-emerald-800 disabled:opacity-40 transition flex items-center gap-1.5; }
+  .btn-secondary { @apply px-3 py-2 bg-white border border-stone-200 rounded-lg text-sm hover:bg-stone-50 disabled:opacity-40 transition flex items-center gap-1.5; }
+  .btn-danger { @apply px-3 py-2 bg-rose-600 text-white rounded-lg text-sm hover:bg-rose-700 transition flex items-center gap-1.5; }
+  .input { @apply w-full px-3 py-2 border border-stone-200 rounded-lg bg-white text-sm focus:outline-none focus:ring-2 focus:ring-emerald-700/20 focus:border-emerald-700; }
+  .card { @apply bg-white border border-stone-200 rounded-xl; }
+  .field-label { @apply text-xs font-medium text-stone-700 uppercase tracking-wider mb-1.5 block; }
+  .th { @apply px-4 py-3 text-left text-xs text-stone-600 uppercase tracking-wider font-medium; }
+  .td { @apply px-4 py-3; }
+}

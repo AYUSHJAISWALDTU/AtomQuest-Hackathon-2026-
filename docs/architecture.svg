@@ -1,0 +1,43 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .title { font: 700 20px 'Inter', sans-serif; fill: #111827; }
+      .label { font: 600 14px 'Inter', sans-serif; fill: #111827; }
+      .sub { font: 400 12px 'Inter', sans-serif; fill: #4B5563; }
+      .box { fill: #F8FAFC; stroke: #CBD5F5; stroke-width: 2; rx: 16; }
+      .accent { fill: #ECFDF3; stroke: #6EE7B7; stroke-width: 2; rx: 14; }
+      .arrow { stroke: #6B7280; stroke-width: 2.5; marker-end: url(#arrow); }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#6B7280" />
+    </marker>
+  </defs>
+
+  <rect x="40" y="30" width="1120" height="660" rx="24" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2" />
+  <text x="80" y="75" class="title">AtomQuest Goal Portal — Architecture Overview</text>
+
+  <rect x="100" y="120" width="1000" height="140" class="box" />
+  <text x="140" y="160" class="label">Browser UI</text>
+  <text x="140" y="185" class="sub">Next.js App Router • React Server + Client Components • Tailwind UI</text>
+  <text x="140" y="210" class="sub">Role-based routes (Employee / Manager / Admin)</text>
+
+  <rect x="100" y="300" width="1000" height="190" class="box" />
+  <text x="140" y="340" class="label">Application Layer (Next.js 14)</text>
+  <text x="140" y="365" class="sub">Server Actions for mutations • API routes for CSV exports</text>
+  <text x="140" y="390" class="sub">Iron-session auth • Zod validation • Audit logging</text>
+  <rect x="720" y="335" width="340" height="120" class="accent" />
+  <text x="750" y="370" class="label">Business Logic</text>
+  <text x="750" y="395" class="sub">Goal validation, approval flow,</text>
+  <text x="750" y="415" class="sub">check-ins, scoring, audit trail</text>
+
+  <rect x="100" y="530" width="1000" height="140" class="box" />
+  <text x="140" y="570" class="label">Data Layer (PostgreSQL)</text>
+  <text x="140" y="595" class="sub">Neon serverless Postgres • Drizzle ORM schema & migrations</text>
+  <text x="140" y="620" class="sub">Tables: users, cycles, goal_sheets, goals, achievements, audit_log</text>
+
+  <line x1="600" y1="260" x2="600" y2="300" class="arrow" />
+  <line x1="600" y1="490" x2="600" y2="530" class="arrow" />
+
+  <text x="640" y="285" class="sub">HTTPS + cookie session</text>
+  <text x="640" y="515" class="sub">SQL over TLS</text>
+</svg>
